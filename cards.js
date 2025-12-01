@@ -1,0 +1,2 @@
+// large card library placeholder
+const CARDS=[{name:'Knight',type:'troop',hp:800,damage:120,cost:3},{name:'Archer',type:'troop',hp:250,damage:80,ranged:true,cost:3},{name:'Giant',type:'troop',hp:2000,damage:150,cost:5},{name:'Fireball',type:'spell',damage:450,aoe:120,cost:4},{name:'Rage',type:'spell',mult:1.4,duration:8000,cost:2},{name:'SkeletonArmy',type:'swarm',count:15,hp:50,damage:40,cost:3}];
